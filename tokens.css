@@ -1,0 +1,56 @@
+@font-face {
+  font-family: Fraunces;
+  src: url("assets/fonts/fraunces.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("assets/fonts/hanken-grotesk.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --font-display: Fraunces, Georgia, serif;
+  --font-body: "Hanken Grotesk", system-ui, sans-serif;
+  --paper: #fffcf6;
+  --white: #fffefa;
+  --ink: #162f50;
+  --body: #30455e;
+  --muted: #526379;
+  --line: #d7dce0;
+  --blue: #204f91;
+  --pale: #edf3fa;
+  --cream: #f6f0e5;
+  --gold: #ffda84;
+  --ochre: #e19a27;
+  --focus: #1468c8;
+  --frost: #162f5038;
+  --white-line: #ffffff33;
+  --scrim: #091c39b3;
+  --shadow: 0 12px 40px #0f1b3217;
+  --container: 1232px;
+  --gap: clamp(16px, 2vw, 24px);
+  --side-inset: max(env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  --gutter: clamp(20px, 6vw, 104px);
+  --radius: 16px;
+  --header: 80px;
+  --dock: 0px;
+  --section: clamp(56px, 6vw, 88px);
+  --ease: 180ms ease-out;
+  --title: clamp(2.5rem, 5.35vw, 5rem);
+  --section-title: clamp(2rem, 3.2vw, 2.875rem);
+}
+@media (max-width: 62rem) {
+  :root {
+    --header: 68px;
+    --dock: calc(max(64px, 4rem) + env(safe-area-inset-bottom, 0px));
+    --gutter: max(6vw, var(--side-inset));
+  }
+}
+@media (max-width: 40rem) {
+  :root { --gutter: max(20px, var(--side-inset)); --radius: 12px; --section-title: clamp(1.65rem, 7.15vw, 2rem); --title: clamp(2rem, 10.1vw, 3rem); }
+}
+@media (min-width: 36rem) and (max-width: 62rem) and (max-height: 30rem) {
+  :root { --header: 56px; --dock: calc(max(56px, 3.5rem) + env(safe-area-inset-bottom, 0px)); }
+}

@@ -1,134 +1,130 @@
-<!DOCTYPE html>
-<html lang="it">
+<!doctype html>
+<html lang="it" id="inizio">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policy — Parrocchia di Pieve Cesato</title>
-    <meta
-      name="description"
-      content="Privacy Policy del sito della Parrocchia di Pieve Cesato."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Privacy Policy | Parrocchia di Pieve Cesato</title>
+    <meta name="description" content="Privacy Policy del sito della Parrocchia di Pieve Cesato." />
     <link rel="icon" type="image/png" href="assets/site-icon.png" />
-    <style>
-      .brand-icon-only {
-        gap: 0;
-      }
-
-      .privacy-topbar-nav {
-        display: flex;
-        align-items: center;
-        gap: 1rem;
-      }
-
-      .privacy-topbar-link {
-        color: var(--muted);
-        font-weight: 600;
-        padding: 0.65rem 0.9rem;
-        border-radius: 999px;
-      }
-
-      .privacy-topbar-link:hover {
-        color: var(--brand);
-        background: rgba(41, 87, 211, 0.08);
-      }
-
-      .privacy-page {
-        padding: 3rem 0 4rem;
-      }
-
-      .privacy-wrap {
-        width: min(calc(100% - 2rem), 860px);
-        margin: 0 auto;
-      }
-
-      .privacy-wrap h1,
-      .privacy-wrap h2 {
-        letter-spacing: -0.03em;
-        color: var(--text);
-      }
-
-      .privacy-wrap h1 {
-        font-size: clamp(2.1rem, 4.6vw, 3.4rem);
-        margin: 0 0 1rem;
-      }
-
-      .privacy-wrap h2 {
-        font-size: 1.28rem;
-        margin: 2.2rem 0 0.85rem;
-      }
-
-      .privacy-wrap p,
-      .privacy-wrap li {
-        color: var(--muted);
-        line-height: 1.8;
-      }
-
-      .privacy-wrap p {
-        margin: 0 0 1rem;
-      }
-
-      .privacy-wrap ul {
-        margin: 0 0 1rem;
-        padding-left: 1.2rem;
-      }
-
-      .privacy-wrap strong {
-        color: var(--text);
-      }
-
-      .privacy-updated {
-        font-weight: 600;
-      }
-
-      @media (max-width: 760px) {
-        .privacy-page {
-          padding: 2rem 0 3rem;
-        }
-
-        .privacy-topbar-link {
-          padding: 0.55rem 0.8rem;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="tokens.css?v=20261225-2" />
+    <link rel="stylesheet" href="styles.css?v=20261225-2" />
+    <script src="script.js?v=20261225-2" defer></script>
   </head>
-  <body>
+  <body class="page-privacy-policy">
+    <a href="#contenuto" class="skip">Vai al contenuto</a>
     <header class="site-header">
       <div class="container nav-wrap">
-        <a class="brand brand-icon-only" href="index.html" aria-label="Parrocchia di Pieve Cesato">
-          <span class="brand-mark">✦</span>
+        <a class="brand" href="index.html" aria-label="Parrocchia di Pieve Cesato, home">
+          <svg
+            class="church"
+            viewBox="0 0 46 52"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.85"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M22 2v10m-4-6h8M8 22l14-10 14 10m-26 0v24m24-24v24M10 26 3 31v15m31-20 8 5v15M1 47h43M8 25h28M17 47V36a5 5 0 0 1 10 0v11"
+            />
+            <path class="door" d="M22 32v14" />
+            <path class="door other" d="M22 32v14" />
+            <circle cx="22" cy="21" r="2.4" />
+            <path d="M6.5 35v4m31-4v4" />
+          </svg>
+          <span>
+            Parrocchia di
+            <strong>Pieve Cesato</strong>
+          </span>
         </a>
-        <div class="privacy-topbar-nav">
-          <a class="privacy-topbar-link" href="index.html">Home</a>
-        </div>
+        <noscript><a class="inline" href="#pagine">Menu</a></noscript>
+        <button hidden class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+          Menu
+          <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+          <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+            <path d="M5 5l14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Principale">
+          <a href="index.html">Home</a>
+          <details class="nav-group">
+            <summary>
+              Scuola e famiglie
+              <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <a href="nido.html">Nido</a>
+              <a href="scuola-materna.html">Scuola dell’infanzia</a>
+              <a href="prescuola.html">Prescuola</a>
+              <a href="cree.html">CREE</a>
+              <a href="campeggio.html">Campeggio</a>
+            </div>
+          </details>
+          <details class="nav-group">
+            <summary>
+              Comunità
+              <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <a href="circolo-anspi.html">Circolo ANSPI</a>
+              <a href="https://www.sagracampagna.it/" target="_blank" rel="noopener noreferrer">
+                Sagra della Campagna
+                <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+                  <path d="M5 19 19 5M6 5h13v13" />
+                </svg>
+              </a>
+              <a href="index.html#giornalino">Giornalino</a>
+            </div>
+          </details>
+          <a href="index.html#news">Notizie</a>
+          <a href="index.html#calendario">Calendario</a>
+          <a href="index.html#contatti" class="button">
+            <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+              <path
+                d="M7.4 3H4Q2.7 3 3 5.2A18.8 18.8 0 0 0 18.8 21Q21 21.3 21 20v-3.4q0-.8-1-1L16 14l-2.6 2A16 16 0 0 1 8 10.6L10 8 8.4 4Q8.2 3 7.4 3Z"
+              />
+            </svg>
+            Contatti
+          </a>
+        </nav>
       </div>
     </header>
-
-    <main class="privacy-page">
+    <main id="contenuto">
       <div class="privacy-wrap">
+        <a class="inline" href="index.html">
+          <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+            <path d="M21 12H4m7-7-7 7 7 7" />
+          </svg>
+          Home
+        </a>
         <h1>Privacy Policy</h1>
         <p class="privacy-updated">Ultimo aggiornamento: 02/04/2026</p>
 
         <p>
-          Questo sito web (“Sito”) è gestito da <strong>Parrocchia di Pieve Cesato</strong>.
+          Questo sito web (“Sito”) è gestito da
+          <strong>Parrocchia di Pieve Cesato</strong>.
         </p>
 
         <h2>1) Titolare del trattamento</h2>
         <p>
-          <strong>Parrocchia di Pieve Cesato</strong><br />
+          <strong>Parrocchia di Pieve Cesato</strong>
+          <br />
           Indirizzo: Via Accarisi 57, 48018 Faenza (RA), Italia
         </p>
 
         <h2>2) Tipi di dati trattati</h2>
         <p>
-          Questo Sito è realizzato come sito informativo statico e <strong>non utilizza cookie di profilazione o tracciamento propri</strong>.
+          Questo Sito è realizzato come sito informativo statico e
+          <strong>non utilizza cookie di profilazione o tracciamento propri</strong>.
         </p>
-        <p>
-          Durante la normale navigazione, possono comunque essere trattati alcuni dati tecnici, ad esempio:
-        </p>
+        <p>Durante la normale navigazione, possono comunque essere trattati alcuni dati tecnici, ad esempio:</p>
         <ul>
           <li>indirizzo IP;</li>
           <li>data e ora della richiesta;</li>
@@ -136,9 +132,7 @@
           <li>informazioni tecniche su browser/dispositivo;</li>
           <li>log di sicurezza e diagnostica.</li>
         </ul>
-        <p>
-          Tali dati possono essere raccolti dal servizio di hosting/CDN utilizzato per erogare il Sito.
-        </p>
+        <p>Tali dati possono essere raccolti dal servizio di hosting/CDN utilizzato per erogare il Sito.</p>
 
         <h2>3) Finalità del trattamento</h2>
         <p>I dati tecnici sono trattati per:</p>
@@ -150,41 +144,47 @@
 
         <h2>4) Base giuridica</h2>
         <p>
-          Il trattamento avviene sulla base del <strong>legittimo interesse</strong> del Titolare (art. 6, par. 1, lett. f GDPR)
-          a garantire funzionamento e sicurezza del Sito, nonché, ove applicabile, per adempimento di obblighi di legge.
+          Il trattamento avviene sulla base del
+          <strong>legittimo interesse</strong>
+          del Titolare (art. 6, par. 1, lett. f GDPR) a garantire funzionamento e sicurezza del Sito, nonché, ove
+          applicabile, per adempimento di obblighi di legge.
         </p>
 
         <h2>5) Cookie e strumenti di tracciamento</h2>
         <p>Alla data di questo documento, il Sito:</p>
         <ul>
-          <li><strong>non installa cookie di profilazione propri</strong>;</li>
-          <li><strong>non utilizza strumenti di analytics o marketing propri</strong> che richiedano consenso;</li>
+          <li>
+            <strong>non installa cookie di profilazione propri</strong>;
+          </li>
+          <li>
+            <strong>non utilizza strumenti di analytics o marketing propri</strong>
+            che richiedano consenso;
+          </li>
           <li>utilizza solo eventuali componenti tecnici strettamente necessari al funzionamento.</li>
         </ul>
         <p>
-          Tuttavia, alcune pagine possono includere contenuti di terze parti (es. Google Maps) che potrebbero installare cookie
-          o raccogliere dati secondo le rispettive policy.
+          Tuttavia, alcune pagine possono includere contenuti di terze parti (es. Google Maps) che potrebbero
+          installare cookie o raccogliere dati secondo le rispettive policy.
         </p>
 
         <h2>6) Conservazione dei dati</h2>
         <p>
-          I dati tecnici e i log sono conservati per il tempo strettamente necessario alle finalità indicate, salvo diversi termini
-          imposti da obblighi di legge o esigenze di sicurezza.
+          I dati tecnici e i log sono conservati per il tempo strettamente necessario alle finalità indicate, salvo
+          diversi termini imposti da obblighi di legge o esigenze di sicurezza.
         </p>
 
         <h2>7) Comunicazione a terzi e trasferimenti</h2>
         <p>
-          Per l’erogazione del Sito, il Titolare può avvalersi di fornitori tecnici (es. hosting/CDN), che trattano dati in qualità
-          di responsabili o autonomi titolari secondo i rispettivi ruoli.
+          Per l’erogazione del Sito, il Titolare può avvalersi di fornitori tecnici (es. hosting/CDN), che trattano
+          dati in qualità di responsabili o autonomi titolari secondo i rispettivi ruoli.
         </p>
         <p>
-          L’eventuale trattamento in Paesi extra-UE avviene nel rispetto del GDPR e tramite strumenti di garanzia previsti dalla normativa applicabile.
+          L’eventuale trattamento in Paesi extra-UE avviene nel rispetto del GDPR e tramite strumenti di garanzia
+          previsti dalla normativa applicabile.
         </p>
 
         <h2>8) Diritti degli interessati</h2>
-        <p>
-          Gli utenti possono esercitare i diritti previsti dagli artt. 15–22 GDPR, tra cui:
-        </p>
+        <p>Gli utenti possono esercitare i diritti previsti dagli artt. 15–22 GDPR, tra cui:</p>
         <ul>
           <li>accesso ai dati;</li>
           <li>rettifica;</li>
@@ -192,42 +192,153 @@
           <li>limitazione del trattamento;</li>
           <li>opposizione, nei casi previsti.</li>
         </ul>
-        <p>
-          Le richieste possono essere inviate ai recapiti del Titolare indicati su questo Sito.
-        </p>
-        <p>
-          È inoltre possibile proporre reclamo al Garante per la Protezione dei Dati Personali.
-        </p>
+        <p>Le richieste possono essere inviate ai recapiti del Titolare indicati su questo Sito.</p>
+        <p>È inoltre possibile proporre reclamo al Garante per la Protezione dei Dati Personali.</p>
 
         <h2>9) Modifiche alla presente informativa</h2>
         <p>
-          Il Titolare si riserva di aggiornare questa Privacy Policy in qualsiasi momento.
-          Le modifiche saranno pubblicate su questa pagina con aggiornamento della data.
+          Il Titolare si riserva di aggiornare questa Privacy Policy in qualsiasi momento. Le modifiche saranno
+          pubblicate su questa pagina con aggiornamento della data.
         </p>
 
         <h2>10) Contenuti incorporati da terze parti (Google Maps)</h2>
         <p>
-          In alcune pagine il Sito incorpora una mappa tramite <strong>Google Maps</strong> (iframe fornito da Google).
+          In alcune pagine il Sito incorpora una mappa tramite
+          <strong>Google Maps</strong>
+          (iframe fornito da Google).
         </p>
         <p>
-          Quando la mappa viene visualizzata, Google può raccogliere dati tecnici (ad esempio indirizzo IP, dati di navigazione
-          e informazioni sul dispositivo) e può installare cookie o tecnologie simili, secondo le proprie informative.
+          Quando la mappa viene visualizzata, Google può raccogliere dati tecnici (ad esempio indirizzo IP, dati di
+          navigazione e informazioni sul dispositivo) e può installare cookie o tecnologie simili, secondo le
+          proprie informative.
         </p>
         <p>
-          <strong>Provider:</strong> Google Ireland Limited (per utenti SEE) / Google LLC<br />
-          <strong>Informativa privacy Google:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+          <strong>Provider:</strong>
+          Google Ireland Limited (per utenti SEE) / Google LLC
+          <br />
+          <strong>Informativa privacy Google:</strong>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/privacy
+          </a>
         </p>
         <p>
-          L’integrazione di Google Maps può comportare un trasferimento di dati verso Paesi extra-UE, nel rispetto delle garanzie previste dalla normativa applicabile.
+          L’integrazione di Google Maps può comportare un trasferimento di dati verso Paesi extra-UE, nel rispetto
+          delle garanzie previste dalla normativa applicabile.
         </p>
       </div>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-wrap">
-        <p>Parrocchia di Pieve Cesato</p>
-        <p><a href="privacy-policy.html">Privacy Policy</a></p>
+    <footer class="site-footer" id="pagine">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html" aria-label="Parrocchia di Pieve Cesato, home">
+              <svg
+                class="church"
+                viewBox="0 0 46 52"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22 2v10m-4-6h8M8 22l14-10 14 10m-26 0v24m24-24v24M10 26 3 31v15m31-20 8 5v15M1 47h43M8 25h28M17 47V36a5 5 0 0 1 10 0v11"
+                />
+                <path class="door" d="M22 32v14" />
+                <path class="door other" d="M22 32v14" />
+                <circle cx="22" cy="21" r="2.4" />
+                <path d="M6.5 35v4m31-4v4" />
+              </svg>
+              <span>
+                Parrocchia di
+                <strong>Pieve Cesato</strong>
+              </span>
+            </a>
+            <p>
+              San Giovanni Battista
+              <br />
+              Via Accarisi 57, 48018 Faenza (RA)
+            </p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Parrocchia+di+Pieve+Cesato+Faenza"
+              class="inline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+                <path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 0 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+              </svg>
+              Come arrivare
+              <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+            </a>
+          </div>
+          <div>
+            <h3>Scuola e famiglie</h3>
+            <a href="nido.html">Nido</a>
+            <a href="scuola-materna.html">Scuola dell’infanzia</a>
+            <a href="prescuola.html">Prescuola</a>
+            <a href="cree.html">CREE</a>
+            <a href="campeggio.html">Campeggio</a>
+          </div>
+          <div>
+            <h3>Comunità</h3>
+            <a href="index.html#news">Notizie</a>
+            <a href="index.html#calendario">Messe e calendario</a>
+            <a href="index.html#giornalino">La Nostra Pieve</a>
+            <a href="circolo-anspi.html">Circolo ANSPI</a>
+            <a href="https://www.sagracampagna.it/" target="_blank" rel="noopener noreferrer">
+              Sagra della Campagna
+              <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-end">
+          <a href="index.html#contatti">Contatti</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="#inizio">
+            Torna su
+            <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </a>
+        </div>
       </div>
     </footer>
+    <nav class="dock" aria-label="Collegamenti rapidi">
+      <a href="index.html#news">
+        <svg class="icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+          <path d="M7 18V3h14v15a3 3 0 0 1-3 3H5a2 2 0 0 1-2-2V8h4m4 0h6m-6 4h6m-6 4h4" />
+        </svg>
+        <span>Notizie</span>
+      </a>
+      <a href="index.html#calendario">
+        <svg class="icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+          <path
+            d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18M7 14h1m4 0h1m4 0h.1M7 17.5h1m4 0h1"
+          />
+        </svg>
+        <span>Calendario</span>
+      </a>
+      <a href="index.html#giornalino">
+        <svg class="icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+          <path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2Zm0 0v15" />
+        </svg>
+        <span>Giornalino</span>
+      </a>
+      <a href="index.html#contatti">
+        <svg class="icon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+          <path
+            d="M7.4 3H4Q2.7 3 3 5.2A18.8 18.8 0 0 0 18.8 21Q21 21.3 21 20v-3.4q0-.8-1-1L16 14l-2.6 2A16 16 0 0 1 8 10.6L10 8 8.4 4Q8.2 3 7.4 3Z"
+          />
+        </svg>
+        <span>Contatti</span>
+      </a>
+    </nav>
   </body>
 </html>
